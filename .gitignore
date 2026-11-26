@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+household_power_consumption.txt
+__pycache__/
+venv/
